@@ -1,0 +1,14 @@
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\bin\Debug\net8.0\JogGyakorlo.exe
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\bin\Debug\net8.0\JogGyakorlo.deps.json
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\bin\Debug\net8.0\JogGyakorlo.runtimeconfig.json
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\bin\Debug\net8.0\JogGyakorlo.dll
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\bin\Debug\net8.0\JogGyakorlo.pdb
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\JogGyakorlo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\JogGyakorlo.AssemblyInfoInputs.cache
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\JogGyakorlo.AssemblyInfo.cs
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\JogGyakorlo.csproj.CoreCompileInputs.cache
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\JogGyakorlo.dll
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\refint\JogGyakorlo.dll
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\JogGyakorlo.pdb
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\JogGyakorlo.genruntimeconfig.cache
+C:\Users\gergo\source\repos\JogGyakorlo\JogGyakorlo\obj\Debug\net8.0\ref\JogGyakorlo.dll

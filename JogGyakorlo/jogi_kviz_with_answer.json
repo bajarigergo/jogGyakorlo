@@ -1,0 +1,2364 @@
+{
+  "quizTitle": "Jogi alapok kvíz",
+  "totalQuestions": 197,
+  "questions": [
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "1",
+      "question": "Az alább felsoroltak közül melyik nem jellemző a társadalmi és jogi normákra?",
+      "options": {
+        "a": "A hipotetikus szerkezet.",
+        "b": "A szankció.",
+        "c": "A múltra irányultság.",
+        "d": "Mindegyik jellemző."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "2",
+      "question": "Az alábbiak közül melyik nem tartozik a társadalmi normák lényeges mozzanatai közé?",
+      "options": {
+        "a": "A magatartás leírása.",
+        "b": "A magatartás minősítése. (tilos, kötelező stb.)",
+        "c": "A következmények leírása.",
+        "d": "Mindegyik oda tartozik."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "3",
+      "question": "Melyik állítás a legjellemzőbb a jogi normákra?",
+      "options": {
+        "a": "A társadalom alkotja, érvényesülését az állam biztosítja.",
+        "b": "Az állam alkotja, érvényesülését az állam biztosítja.",
+        "c": "Az állam alkotja, érvényesülését a társadalom biztosítja.",
+        "d": "A társadalom alkotja, érvényesülését a társadalom biztosítja."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "4",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "A jogi normákat gyorsabban meg lehet változtatni, mint az erkölcsi normákat.",
+        "b": "Az erkölcsi normák szankciórendszerét a társadalmi nyomás jellemzi.",
+        "c": "A jogi norma az emberek formális magatartására irányul.",
+        "d": "Mindhárom előző állítás igaz."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "5",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "Az erkölcsi normákat gyorsabban meg lehet változtatni, mint a jogi normákat.",
+        "b": "Az erkölcsi normák szankciórendszerét a társadalmi nyomás jellemzi.",
+        "c": "A jogi norma az emberek formális magatartására irányul.",
+        "d": "Mindhárom előző állítás igaz."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "5/A",
+      "question": "Hányféle módját ismerjük a jogképződésnek, a jogi normák létrejöttének? Sorolja is fel ezeket.",
+      "options": {
+        "a": "2",
+        "b": "3 szokásjogi, jogalkalmazói (bírói), jogalkotói",
+        "c": "4",
+        "d": "5"
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "5/B",
+      "question": "Melyik jogképződési mód során jön létre a precedensjog?",
+      "options": {
+        "a": "Szokásjogi jogképződés útján.",
+        "b": "Jogalkalmazói jogképződés útján.",
+        "c": "Jogalkotói jogképződés útján.",
+        "d": "Megyegyezés útján."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "6",
+      "question": "A jog melyik funkciójának megvalósítását biztosítja elsősorban a bírósági szervezet?",
+      "options": {
+        "a": "Az integráló funkciót.",
+        "b": "A konfliktus-feloldó funkciót.",
+        "c": "A társadalomszervező funkciót.",
+        "d": "Egyik funkció megvalósítását sem biztosítja."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "6/A",
+      "question": "A jog melyik funkciójának megvalósítását biztosítják elsősorban a közigazgatási hatóságok?",
+      "options": {
+        "a": "Az integráló funkciót.",
+        "b": "A konfliktus-feloldó funkciót.",
+        "c": "A társadalomszervező funkciót.",
+        "d": "Egyik funkció megvalósítását sem biztosítják."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "7",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "Az anyagi jogforrás azt a szervet jelenti, amelytől a jogi norma ered.",
+        "b": "Az alaki jogforrás azt a formát jelenti, amelyben a jogi norma megjelenik.",
+        "c": "Elsődleges jogforrás maga a jogalkotó hatalom, az állam.",
+        "d": "Mindhárom előző állítás igaz."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "8",
+      "question": "Mit mond ki a \"Lex superior derogat legi inferiori\" alapelv?",
+      "options": {
+        "a": "A később megalkotott jogszabály a korábbinak a hatályát lerontja.",
+        "b": "A speciális jogszabályt kell alkalmazni az általánossal szemben.",
+        "c": "Alacsonyabb szintű jogszabály nem ellenkezhet magasabb szintűvel.",
+        "d": "Jogszabállyal ellentétes másik jogszabályt nem lehet alkotni."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "8/A",
+      "question": "Mit mond ki a \"Lex posterior derogat legi priori\" alapelv?",
+      "options": {
+        "a": "A később megalkotott jogszabály a korábbinak a hatályát lerontja.",
+        "b": "A speciális jogszabályt kell alkalmazni az általánossal szemben.",
+        "c": "Alacsonyabb szintű jogszabály nem ellenkezhet magasabb szintűvel.",
+        "d": "Jogszabállyal ellentétes másik jogszabályt nem lehet alkotni."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "9",
+      "question": "Az alábbi jogszabályok közül melyik tartozik az anyagi jog körébe?",
+      "options": {
+        "a": "A büntetőeljárásról szóló törvény.",
+        "b": "A polgári eljárásról szóló törvény.",
+        "c": "Az általános közigazgatási rendtartásról szóló törvény.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "10",
+      "question": "Az alábbi jogszabályok közül melyik tartozik az anyagi jog körébe?",
+      "options": {
+        "a": "A büntetőeljárásról szóló törvény.",
+        "b": "A polgári törvénykönyv.",
+        "c": "Az általános közigazgatási rendtartásról szóló törvény.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "11",
+      "question": "Az alábbi jogszabályok közül melyik tartozik az alaki jog körébe?",
+      "options": {
+        "a": "A büntető törvénykönyv.",
+        "b": "A büntetőeljárásról szóló törvény.",
+        "c": "A polgári törvénykönyv.",
+        "d": "A munka törvénykönyve."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "12",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A polgári jog a közjog területéhez tartozik.",
+        "b": "A büntetőjog a magánjog területéhez tartozik.",
+        "c": "A kereskedelmi jog a magánjog területéhez tartozik.",
+        "d": "A közigazgatási jog a magánjog területéhez tartozik."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "12/A",
+      "question": "Mit nevezünk joghézagnak?",
+      "options": {
+        "a": "Amikor a bíróság nem tud választani két alkalmazandó jogszabály közül.",
+        "b": "Amikor két jogszabály egymásnak ellentmondó.",
+        "c": "Amikor a jog nem tartalmaz választ egy adott kérdésre.",
+        "d": "Amikor nincs olyan bíróság, amelyik dönthetne egy adott kérdésben."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "12/B",
+      "question": "Melyik jogág szabályozási körébe tartozik a gyülekezési jog?",
+      "options": {
+        "a": "Polgári jog.",
+        "b": "Alkotmányjog.",
+        "c": "Munkajog.",
+        "d": "Közigazgatási jog."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "13",
+      "question": "Melyik állítás igaz az angolszász jogrendszerekre?",
+      "options": {
+        "a": "A jogalkotás és jogalkalmazás szférája mereven elválik egymástól.",
+        "b": "A szabályok jelentős része nincs törvénybe foglalva.",
+        "c": "E jogrendszerek pillérei az írott jogforrások.",
+        "d": "A joganyag önálló, zárt rendszert alkot."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "14",
+      "question": "Melyik jogrendszerre a leginkább jellemző, hogy politikailag erősen kötött?",
+      "options": {
+        "a": "Az angolszász jogrendszerekre.",
+        "b": "A szocialista jogrendszerekre.",
+        "c": "A kontinentális jogrendszerekre.",
+        "d": "A vallási alapú jogrendszerekre."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "15",
+      "question": "Melyik állítás igaz a kontinentális jogrendszerekre?",
+      "options": {
+        "a": "A bírónak jelentős szerepe van a jogalkotásban.",
+        "b": "A jogszabályok kevésbé elvontak és általánosak.",
+        "c": "A joganyag önálló, zárt rendszert alkot.",
+        "d": "A jogszabályok egy-egy vitás ügy eldöntésekor keletkeznek."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "16",
+      "question": "Melyik állítás nem igaz a szocialista jogrendszerekre vonatkozóan?",
+      "options": {
+        "a": "A politika közvetlenül befolyásolja a jogot.",
+        "b": "A magánjognak kisebb a jelentősége.",
+        "c": "A jogi túlszabályozás jellemző.",
+        "d": "Mindegyik fenti állítás igaz rá."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "01_Jogi_alapok",
+      "questionNumber": "17",
+      "question": "Melyik állítás nem igaz a szocialista jogrendszerekre vonatkozóan?",
+      "options": {
+        "a": "A politika közvetlenül befolyásolja a jogot.",
+        "b": "A magánjognak nagy jelentősége van.",
+        "c": "A jogi túlszabályozás jellemző.",
+        "d": "Mindegyik fenti állítás igaz rá."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "18",
+      "question": "A tényeknek olyan összessége, amelyhez valamilyen joghatás fűződik, ...",
+      "options": {
+        "a": "a jogi norma diszpozíciója.",
+        "b": "a jogi norma szankciója.",
+        "c": "a jogi norma hipotézise.",
+        "d": "a jogi norma jogkövetkezménye."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "19",
+      "question": "Az a magatartási szabály, amelyet a jogalkotó a jogalany számára előír, ...",
+      "options": {
+        "a": "a jogi norma diszpozíciója.",
+        "b": "a jogi norma szankciója.",
+        "c": "a jogi norma hipotézise.",
+        "d": "a jogi norma jogkövetkezménye."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "20",
+      "question": "Egészítse ki a kipontozott részt. A ... esetén a jogalkotó nem határozza meg, hogy mely tényállás esetén szükséges a normában meghatározott magatartást tanúsítani, csupán példaszerűen felsorolja azokat.",
+      "options": {
+        "a": "zárt tényállás",
+        "b": "nyitott tényállás",
+        "c": "parancsoló norma",
+        "d": "diszpozitív norma"
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "21",
+      "question": "Milyenfajta rendelkezés nem fordulhat elő a jogi norma diszpozíciójában?",
+      "options": {
+        "a": "tiltó",
+        "b": "parancsoló",
+        "c": "megengedő",
+        "d": "mindhárom előfordulhat"
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "22",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A lopás bűncselekménye mindig vagyoni jellegű szankciót von maga után.",
+        "b": "A jogi norma megsértése nem járhat személyi jellegű szankcióval.",
+        "c": "A szankció egyidejűleg mindig csak egyféle joghátrányt alkalmazhat.",
+        "d": "Az érvénytelenség a szankciók egyik típusa."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "23",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Az apaság vélelme nem megdönthető.",
+        "b": "A fikció esetén lehetőség van az ellenkező bizonyítására.",
+        "c": "A 14. életévét be nem töltött személy cselekvőképtelenségének vélelme megdönthető.",
+        "d": "A vélelem legfontosabb jogi következménye a bizonyítási teher megfordítása."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "24",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Az apaság vélelme megdönthető.",
+        "b": "A fikció esetén lehetőség van az ellenkező bizonyítására.",
+        "c": "A 14. életévét be nem töltött személy cselekvőképtelenségének vélelme megdönthető.",
+        "d": "A fikció legfontosabb jogi következménye a bizonyítási teher megfordítása."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "25",
+      "question": "Egy jogszabály érvényességének hány feltétele van? Sorolja is fel ezeket.",
+      "options": {
+        "a": "3, a következők:",
+        "b": "4, a következők: megfelelő szerv; megfelelő eljárás; kihirdetés; hierarchiába illeszkedés",
+        "c": "2, a következők:",
+        "d": "5, a következők:"
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "26",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A jogszabály időbeli hatálya nem lehet visszamenőleges.",
+        "b": "A magyar jogszabályok területi hatálya Magyarország teljes területe.",
+        "c": "Egy jogszabály lehet egyidejűleg érvényes, de nem hatályos.",
+        "d": "Egy jogszabály lehet egyidejűleg hatályos és érvénytelen."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "27",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Egy magyar jogszabály minden magyar állampolgárra vonatkozik.",
+        "b": "Egy jogszabály csak a jövőre vonatkozóan állapíthat meg kötelezettséget.",
+        "c": "A személyi hatály azt határozza meg, hogy ki alkotta a jogszabályt.",
+        "d": "Egy magyar jogszabály csak magyar állampolgárokra vonatkozik."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "28",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Egy jogszabály nem érvényes, ha a köztársasági elnök nem írta alá.",
+        "b": "Egy törvény nem érvényes, ha ellenkezik egy rendelettel.",
+        "c": "Egy jogszabály nem érvényes, ha nem hirdették ki.",
+        "d": "Mindhárom fenti állítás hamis."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "29",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Egy jogszabály nem érvényes, ha a köztársasági elnök nem írta alá.",
+        "b": "Egy rendelet nem érvényes, ha ellenkezik egy törvénnyel.",
+        "c": "Egy jogszabály akkor is érvényes, ha nem hirdették ki.",
+        "d": "Mindhárom fenti állítás hamis."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "30",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A jogszabályok tudományos értelmezésének csak az adott ügyben van kötelező ereje.",
+        "b": "A jogalkotói jogszabály értelmezés minden címzettre nézve kötelező.",
+        "c": "A jogalkalmazói jogszabály értelmezésnek nincs kötelező ereje.",
+        "d": "A jogalkotói jogszabály értelmezés tilos."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "31",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A közigazgatási szervek eljárása mindig kezdeményezésre indul.",
+        "b": "A jogalanyok önkéntes jogkövetését is jogalkalmazásnak tekintjük.",
+        "c": "A jogalkalmazás célja mindig valamilyen jogsérelem orvoslása.",
+        "d": "A jogalkalmazás utolsó lépése a tényállás megállapítása."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "32",
+      "question": "Melyik nem következhet be a jogalkalmazás eredményeképpen?",
+      "options": {
+        "a": "Jogviszony keletkezése.",
+        "b": "Jogviszony megszűnése.",
+        "c": "Jogviszony módosulása.",
+        "d": "Mindhárom fenti bekövetkezhet."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "33",
+      "question": "Mely szerv biztosítja a bíróságok egységes jogalkalmazását?",
+      "options": {
+        "a": "Az alkotmánybíróság.",
+        "b": "A törvényszék.",
+        "c": "Az ítélőtábla.",
+        "d": "A Kúria."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "33/A",
+      "question": "Mely szerv biztosítja a bíróságok egységes jogalkalmazását?",
+      "options": {
+        "a": "Az alkotmánybíróság.",
+        "b": "Az ítélőtábla.",
+        "c": "A Kúria.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "34",
+      "question": "Melyik nem tartozik a jogszabály értelmezésének módszerei közé?",
+      "options": {
+        "a": "A rendszertani értelmezés.",
+        "b": "A történeti értelmezés.",
+        "c": "A módszertani értelmezés.",
+        "d": "A logikai értelmezés."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "35",
+      "question": "A jogviszony szerkezeti elemei közé tartozik",
+      "options": {
+        "a": "a jogviszony helye.",
+        "b": "a jogviszony ideje.",
+        "c": "a jogviszony tartalma.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "36",
+      "question": "Ingatlan adásvételi szerződés esetén a jogviszony tárgya",
+      "options": {
+        "a": "a vételár kifizetése.",
+        "b": "a tulajdonjog átruházása.",
+        "c": "az ingatlan.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "37",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A kötelmi jogban a relatív szerkezetű jogviszonyok jellemzők.",
+        "b": "A tulajdonjog abszolút szerkezetű jogviszony.",
+        "c": "Ha több, mint 2 fél szerepel a szerződésben, az abszolút szerkezetű jogviszonyt eredményez.",
+        "d": "A károkozás relatív szerkezetű jogviszonyt teremt."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "38",
+      "question": "Az alábbiak (a,b,c) közül melyik nem rendelkezik jogi személyiséggel?",
+      "options": {
+        "a": "Az Állam.",
+        "b": "Az egyesület.",
+        "c": "A társasház.",
+        "d": "Mindegyik rendelkezik."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "38/A",
+      "question": "Az alábbiak (a,b,c) közül melyik nem rendelkezik jogi személyiséggel?",
+      "options": {
+        "a": "Az Állam.",
+        "b": "Az egyesület.",
+        "c": "Az egyetem.",
+        "d": "Mindegyik rendelkezik."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "02_Jogszabalytan",
+      "questionNumber": "39",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Együttes kötelezettek bármelyikétől az egész tartozás követelhető.",
+        "b": "Egyetemleges kötelezettek egyidejűleg, de arányosan kötelesek teljesíteni.",
+        "c": "A kezes az adóssal fele-fele arányban köteles teljesíteni a tartozást.",
+        "d": "Mindhárom fenti állítás hamis."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "40",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "Aki jogképes, az önállóan köthet szerződést.",
+        "b": "Aki jogképes, az jogosultságok alanya lehet.",
+        "c": "Aki betöltötte a 14. életévét az jogképes.",
+        "d": "Mindhárom előző állítás igaz."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "41",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A jogképesség a születéssel kezdődik.",
+        "b": "A jogképesség mindig a születés előtti 300-adik napon kezdődik.",
+        "c": "A jogképesség mindig a fogamzástól kezdődik.",
+        "d": "A magzat jogképessége feltételes."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "42",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A bíróság korlátozhatja a természetes személy jogképességét.",
+        "b": "A Ptk. nem korlátozhatja az ember cselekvőképességét.",
+        "c": "Aki cselekvőképes, az önállóan köthet szerződést.",
+        "d": "Mindhárom fenti állítás hamis."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "43",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "17 éves személy is lehet nagykorú.",
+        "b": "17 éves személy is lehet cselekvőképes.",
+        "c": "13 éves személy is lehet korlátozottan cselekvőképes.",
+        "d": "Mindhárom előző állítás igaz."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "44",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "A kiskorú személy a házasságkötéssel nagykorúvá válik.",
+        "b": "17 éves személy is lehet cselekvőképes.",
+        "c": "A 13 éves személy minden esetben cselekvőképtelennek minősül.",
+        "d": "Mindhárom előző állítás igaz."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "45",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "Nagykorú személy is lehet cselekvőképtelen.",
+        "b": "Kiskorú személy is lehet korlátozottan cselekvőképes.",
+        "c": "A kiskorú személy házasságkötése minden esetben érvénytelen.",
+        "d": "Mindhárom előző állítás igaz."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "46",
+      "question": "Mit nem tehet meg önállóan a korlátozottan cselekvőképes kiskorú?",
+      "options": {
+        "a": "Tetszőleges értékű ajándékot adhat.",
+        "b": "Tetszőleges értékű ajándékot elfogadhat.",
+        "c": "Rendelkezhet munkával szerzett jövedelmével.",
+        "d": "Mindhárom fenti jognyilatkozatot megteheti önállóan."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "47",
+      "question": "Melyik nem tartozik a gyám feladatai közé?",
+      "options": {
+        "a": "A gyermek gondozása, nevelése.",
+        "b": "A gyermek vagyonának kezelése.",
+        "c": "A gyermek törvényes képviselete.",
+        "d": "Mindhárom fenti a gyám feladatai közé tartozik."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "48",
+      "question": "Melyikkel nem feltétlenül kell rendelkeznie a jogi személynek?",
+      "options": {
+        "a": "Székhellyel.",
+        "b": "Saját vagyonnal.",
+        "c": "Telephellyel.",
+        "d": "Képviselővel."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "49",
+      "question": "Ki felel a jogi személy tartozásaiért?",
+      "options": {
+        "a": "A vezető tisztségviselő.",
+        "b": "A döntéshozó szerv.",
+        "c": "A tagok és alapítók.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "50",
+      "question": "Mikor jön létre a jogi személy?",
+      "options": {
+        "a": "A létesítő okirat aláírásakor.",
+        "b": "A bejegyzési kérelem bírósághoz történő benyújtásakor.",
+        "c": "A bírósági nyilvántartásba vétel megtörténtekor.",
+        "d": "A bírósági határozat kézbesítésekor."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "51",
+      "question": "Ki látja el a jogi személy tulajdonosainak érdekvédelmét?",
+      "options": {
+        "a": "A könyvvizsgáló.",
+        "b": "A vezető tisztségviselő.",
+        "c": "A felügyelőbizottság.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "52",
+      "question": "Ki látja el a jogi személy törvényes működésének felügyeletét?",
+      "options": {
+        "a": "Az ügyészség.",
+        "b": "A felügyelőbizottság.",
+        "c": "A nyilvántartó bíróság.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "53",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "Összeolvadásnál a korábbi jogi személyek megszűnnek.",
+        "b": "Kiválásnál a jogi személy megszűnik.",
+        "c": "Különválásnál a jogi személy megszűnik.",
+        "d": "Átalakulásnál a korábbi jogi személy megszűnik."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "54",
+      "question": "Melyik nem tartozik a (jogi személy) jogutód nélküli megszűnés esetei közé?",
+      "options": {
+        "a": "A tagok kimondják a megszűnést.",
+        "b": "A létesítő okiratban meghatározott idő eltelik.",
+        "c": "A jogi személy tartozása meghaladja a vagyonát.",
+        "d": "A jogosult szerv megszünteti."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "55",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Alapítvány létrehozásához legalább 10 alapító szükséges.",
+        "b": "Az egyesület megszűnik, ha tagjainak száma tartósan nem éri el a 12 főt.",
+        "c": "Az egyesület átalakulhat alapítvánnyá.",
+        "d": "Egyik fenti állítás sem igaz."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "56",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Alapítvány létrehozásához legalább 10 alapító szükséges.",
+        "b": "Az egyesület megszűnik, ha tagjainak száma tartósan nem éri el a 10 főt.",
+        "c": "Az alapítvány átalakulhat egyesületté.",
+        "d": "Egyik fenti állítás sem igaz."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "57",
+      "question": "Egyesületnél mely esetben kötelező a felügyelőbizottság létrehozása?",
+      "options": {
+        "a": "Ha a tagok több, mint negyede nem természetes személy.",
+        "b": "Ha a tagok létszáma az 50 főt meghaladja.",
+        "c": "Ha a könyvvizsgáló ezt kéri.",
+        "d": "Egyik fenti esetben sem kötelező."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "58",
+      "question": "Egyesületnél mely esetben kötelező a felügyelőbizottság létrehozása?",
+      "options": {
+        "a": "Ha a tagok több, mint fele nem természetes személy.",
+        "b": "Ha a tagok létszáma az 50 főt meghaladja.",
+        "c": "Ha a könyvvizsgáló ezt kéri.",
+        "d": "Egyik fenti esetben sem kötelező."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "03_Szemelyek_joga",
+      "questionNumber": "59",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Alapítvány nem, de egyesület létrehozható gazdasági tevékenység folytatására.",
+        "b": "Egyesület nem, de alapítvány létrehozható gazdasági tevékenység folytatására.",
+        "c": "Sem egyesület, sem alapítvány nem hozható létre gazdasági tevékenység folytatására.",
+        "d": "Egyesület és alapítvány is létrehozható gazdasági tevékenység folytatására."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "60",
+      "question": "Melyik jellemző a kontinentális (német) társasági modellre?",
+      "options": {
+        "a": "Erősen megosztott a tulajdonosi szerkezet.",
+        "b": "Csekély a társasági formaválaszték.",
+        "c": "A társasági szervek élesen elkülönülnek egymástól.",
+        "d": "Egyik sem jellemző."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "61",
+      "question": "Melyik nem jellemző az angol-amerikai társasági modellre?",
+      "options": {
+        "a": "A társasági jog szorosan összefonódik a tőkepiac intézményeivel.",
+        "b": "A társaságnak egységes vezető szerve van.",
+        "c": "A könyvvizsgáló szerepe és felelőssége csekély.",
+        "d": "Mindegyik fenti állítás jellemző rá."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "62",
+      "question": "Az alábbiak közül melyik szolgálja a közérdeket a társasági jogban?",
+      "options": {
+        "a": "A diszpozitív szabályozás.",
+        "b": "A cégnyilvánosság elve.",
+        "c": "A választott bírósági eljárás igénybevételének lehetősége.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "63",
+      "question": "Melyik társasági forma nem hozható létre egyszemélyes gazdasági társaságként?",
+      "options": {
+        "a": "Egyszemélyes korlátolt felelősségű társaság.",
+        "b": "Egyszemélyes betéti társaság.",
+        "c": "Egyszemélyes részvénytársaság.",
+        "d": "Mindhárom forma létrehozható."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "64",
+      "question": "Melyik társasági forma hozható létre egyszemélyes gazdasági társaságként?",
+      "options": {
+        "a": "Egyszemélyes betéti társaság.",
+        "b": "Egyszemélyes korlátolt felelősségű társaság.",
+        "c": "Egyszemélyes közkereseti társaság.",
+        "d": "Egyik sem hozható létre."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "65",
+      "question": "Hány tag alapíthat közkereseti társaságot?",
+      "options": {
+        "a": "Legalább egy beltag.",
+        "b": "Legalább egy beltag és egy kültag.",
+        "c": "Legalább két tag.",
+        "d": "Legalább két beltag."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "66",
+      "question": "Milyen célt szolgál a társasági formakényszer?",
+      "options": {
+        "a": "A hitelezők védelmét.",
+        "b": "A kisebbségi jogok védelmét.",
+        "c": "A társulási szabadság érvényre jutását.",
+        "d": "A közérdeket."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "67",
+      "question": "Hányféle társasági formában alapítható gazdasági társaság? Sorolja is fel őket.",
+      "options": {
+        "a": "3, a következők:"
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "68",
+      "question": "Az alábbiak közül melyik szervezet nem rendelkezik jogi személyiséggel?",
+      "options": {
+        "a": "A korlátolt felelősségű társaság.",
+        "b": "A betéti társaság.",
+        "c": "A részvénytársaság.",
+        "d": "Mindegyik rendelkezik."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "68/A",
+      "question": "Az alábbiak közül melyik szervezet nem rendelkezik jogi személyiséggel?",
+      "options": {
+        "a": "A korlátolt felelősségű társaság.",
+        "b": "Az egyéni cég.",
+        "c": "A részvénytársaság.",
+        "d": "Mindegyik rendelkezik."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "69",
+      "question": "Az alábbiak közül melyik nem lehet apport gazdasági társaság alapítása során?",
+      "options": {
+        "a": "Egy személyautó.",
+        "b": "Egy találmány.",
+        "c": "Szerződésen alapuló követelés.",
+        "d": "A fentiek mindegyike lehet apport."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "70",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Közkereseti társaság nem lehet egy korlátolt felelősségű társaságnak tagja.",
+        "b": "Betéti társaság nem lehet egy közkereseti társaságnak tagja.",
+        "c": "Korlátolt felelősségű társaság nem lehet egy betéti társaságnak beltagja.",
+        "d": "Részvénytársaságnak csak természetes személyek lehetnek a tagjai."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "71",
+      "question": "Melyiket nem kezdeményezhetik a G.T. szavazati jogok 5%-ával rendelkező tagjai?",
+      "options": {
+        "a": "Egyedi könyvvizsgálatot.",
+        "b": "A legfőbb szerv összehívását.",
+        "c": "Egy tag kizárását.",
+        "d": "A társaság igényének érvényesítését egy taggal szemben."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "72",
+      "question": "Kik szavazhatnak a gazdasági társaság legfőbb szervének ülésén?",
+      "options": {
+        "a": "A társaság tagjai.",
+        "b": "A társaság tagjai és a vezető tisztségviselő.",
+        "c": "A tagok és a felügyelő bizottság tagjai.",
+        "d": "A tagok és a cégvezetők."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "73",
+      "question": "Melyik tartozik a gazdasági társaság felügyelőbizottságának feladatai közé?",
+      "options": {
+        "a": "A vezető tisztségviselő megválasztása és visszahívása.",
+        "b": "A könyvvizsgáló ellenőrzése.",
+        "c": "Az ügyvezetés ellenőrzése.",
+        "d": "A beszámoló elkészítése."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "74",
+      "question": "A gazdasági társaság melyik szerve kezdeményezheti egy tag kizárását?",
+      "options": {
+        "a": "A felügyelő bizottság.",
+        "b": "A legfőbb szerv.",
+        "c": "A vezető tisztségviselő.",
+        "d": "Egyik sem, mert tagot nem lehet kizárni."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "75",
+      "question": "Melyik szerv dönt a társaság jogutód nélküli megszűnéséről?",
+      "options": {
+        "a": "A legfőbb szerv.",
+        "b": "A felügyelő bizottság.",
+        "c": "A vezető tisztségviselő.",
+        "d": "A könyvvizsgáló."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "76",
+      "question": "Melyik állítás hamis a Kft-re vonatkozóan?",
+      "options": {
+        "a": "Kft. esetén a tagok törzsbetétei különböző mértékűek lehetnek.",
+        "b": "Az egyes törzsbetétek mértéke legalább 100.000 Ft.",
+        "c": "A törzstbetétek összege a törzstőke, melynek minimális mértéke 1 millió Ft.",
+        "d": "Egy tagnak több törzsbetéte is lehet."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "77",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A Bt. alaptőkéje nem lehet kevesebb, mint 100.000 Ft.",
+        "b": "A Zrt. alaptőkéje nem lehet kevesebb, mint 5 millió Ft.",
+        "c": "Az Nyrt. alaptőkéje nem lehet kevesebb, mint 20 millió Ft.",
+        "d": "A közkereseti társaság alaptőkéjére nincs minimális előírás."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "04_Tarsasagi_jog",
+      "questionNumber": "78",
+      "question": "Kinek a tulajdona a betéti társaság vagyona?",
+      "options": {
+        "a": "A beltagok közös tulajdona.",
+        "b": "Valamennyi tag közös tulajdona.",
+        "c": "A társaság tulajdona.",
+        "d": "Az alapító tagok közös tulajdona."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "79",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "Az egyesülés jogi személyiséggel rendelkezik.",
+        "b": "Az egyesülés vagyonát meghaladó tartozásaiért a tagok nem felelnek.",
+        "c": "Az egyesülés saját nyereségre nem törekszik.",
+        "d": "Az egyesülés célja a tagok tevékenységének összehangolása."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "80",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A szövetkezet tagjainak többsége természetes személy.",
+        "b": "A szövetkezet valamennyi tagjának személyes közreműködést kell vállalnia.",
+        "c": "Szövetkezeti jogvitára választott-bírósági eljárás nem köthető ki.",
+        "d": "A szövetkezet nem rendelkezik jogi személyiséggel."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "81",
+      "question": "Hány személy alapíthat szövetkezetet?",
+      "options": {
+        "a": "Legalább 2 személy.",
+        "b": "Legalább 3 személy.",
+        "c": "Legalább 10 személy.",
+        "d": "Egy személy is alapíthat."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "82",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A szövetkezet közgyűlésén minden tagnak egy szavazata van.",
+        "b": "Szövetkezetnél kötelező a könyvvizsgáló kinevezése.",
+        "c": "Szövetkezetnél kötelező a felügyelőbizottság működése.",
+        "d": "A szövetkezet ügyvezetését az igazgatóság látja el."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "83",
+      "question": "Melyik szervezet nem vehet részt tagként vállalatcsoportban?",
+      "options": {
+        "a": "Korlátolt felelősségű társaság.",
+        "b": "Szövetkezet.",
+        "c": "Egyesülés.",
+        "d": "Betéti társaság."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "84",
+      "question": "Melyik állítás hamis a vállalatcsoportra vonatkozóan?",
+      "options": {
+        "a": "Legalább egy uralkodó tag és 3 ellenőrzött tag szükséges hozzá.",
+        "b": "A cégbíróság a cégnyilvántartásba bejegyzi.",
+        "c": "Az uralkodó tag nem utasíthatja az ellenőrzött tagokat.",
+        "d": "Önálló jogi személyiséggel nem rendelkezik."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "85",
+      "question": "Az alábbiak közül ki nem lehet egyéni vállalkozó?",
+      "options": {
+        "a": "17 éves, házasságot kötött személy.",
+        "b": "Közkereseti társaság tagja.",
+        "c": "Korlátolt felelősségű társaság tagja.",
+        "d": "Betéti társaság kültagja."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "86",
+      "question": "Melyik szervezet vezeti az egyéni vállalkozók nyilvántartását?",
+      "options": {
+        "a": "A Nemzeti Adó és Vámhivatal (NAV).",
+        "b": "A cégbíróság.",
+        "c": "A törvényszék.",
+        "d": "A céginformációs szolgálat."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "87",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Az egyéni vállalkozónak nem lehet alkalmazottja.",
+        "b": "A tevékenység csak egyéni vállalkozói igazolvány kiállítása után végezhető.",
+        "c": "Az egyéni vállalkozó a kötelezettségeiért csak vállalkozói vagyonával felel.",
+        "d": "Az egyéni vállalkozó köteles személyesen közreműködni a tevékenység folytatásában."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "88",
+      "question": "Melyik állítás hamis az egyéni cégre vonatkozóan?",
+      "options": {
+        "a": "Az egyéni cég jogképes.",
+        "b": "Az egyéni cég jogi személyiséggel rendelkezik.",
+        "c": "Az egyéni céget a cégbíróság tartja nyilván.",
+        "d": "Az egyéni cégnek cégjegyzékszáma van."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "89",
+      "question": "Ki alapíthat egyéni céget?",
+      "options": {
+        "a": "Minden nagykorú, cselekvőképes személy.",
+        "b": "Minden nagykorú, cselekvőképes magyar állampolgár.",
+        "c": "Aki az egyéni vállalkozói nyilvántartásban szerepel.",
+        "d": "Minden nagykorú, cselekvőképes személy, aki nem korlátlanul felelős tagja G.T.-nak."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "90",
+      "question": "Az alábbiak közül melyik nem lehet egy egyéni cég alapításkori jegyzett tőkéje?",
+      "options": {
+        "a": "100.000 Ft plusz egy 200.000 Ft értékű autó.",
+        "b": "100.000 Ft plusz egy 100.000 Ft értékű autó.",
+        "c": "Egy 300.000 Ft értékű autó.",
+        "d": "100.000 Ft."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "91",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A köztestület közfeladatot lát el.",
+        "b": "A köztestületet a tagjai szabad elhatározásukkal hozzák létre.",
+        "c": "A köztestület jogi személy.",
+        "d": "A Magyar Orvosi Kamara is egy köztestület."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "92",
+      "question": "Az alábbiak közül (a,b,c) melyik nem köztestület?",
+      "options": {
+        "a": "Magyar Tudományos Akadémia",
+        "b": "Magyar Ügyvédi Kamara",
+        "c": "Magyar Labdarúgó Szövetség",
+        "d": "Mindhárom köztestület"
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "92/A",
+      "question": "Az alábbiak közül (a,b,c) melyik nem köztestület?",
+      "options": {
+        "a": "Magyar Tudományos Akadémia",
+        "b": "Magyar Ügyvédi Kamara",
+        "c": "Magyar Kereskedelmi és Iparkamara",
+        "d": "Mindhárom köztestület"
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "05_Egyeb_jogalanyok",
+      "questionNumber": "93",
+      "question": "Az alábbiak közül melyik nem lehet közhasznú státuszú?",
+      "options": {
+        "a": "A köztestület.",
+        "b": "Az egyesület.",
+        "c": "Az alapítvány.",
+        "d": "A nonprofit Kft."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "94",
+      "question": "Az alábbi jogalanyok közül melyiknek nincs cégjegyzékszáma?",
+      "options": {
+        "a": "Az egyesülésnek.",
+        "b": "A szövetkezetnek.",
+        "c": "Az egyesületnek.",
+        "d": "Az egyéni cégnek."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "95",
+      "question": "Az alábbiak közül melyik nem a cégbíróság feladata?",
+      "options": {
+        "a": "Cégbejegyzési eljárás lefolytatása.",
+        "b": "Felszámolási eljárás lefolytatása.",
+        "c": "Döntés a közhasznúvá minősítésről.",
+        "d": "Törvényességi felügyeleti eljárás lefolytatása cégekkel kapcsolatban."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "96",
+      "question": "Az alábbi esetek közül melyik fordulhat elő egy céggel kapcsolatban?",
+      "options": {
+        "a": "Székhelye Vácon van, telephelye nincs, fióktelepe Vácon van.",
+        "b": "Székhelye nincs, telephelye Vácon van, fióktelepe Vácon van.",
+        "c": "Székhelye Vácon van, telephelye Vácon van, fióktelepe nincs.",
+        "d": "Székhelye Vácon van, telephelye Vácon van, fióktelepe Vácon van."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "97",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A cégbejegyzési kérelmet csak elektronikus úton lehet benyújtani.",
+        "b": "A cégbejegyzési eljárás nem-peres eljárás.",
+        "c": "A kérelmet a létesítő okirat aláírásától számított 30 napon belül kell benyújtani.",
+        "d": "A cégbejegyzési eljárás során a jogi képviselet nem kötelező."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "98",
+      "question": "Ki dönt egy cég esetén a végelszámolásról?",
+      "options": {
+        "a": "A cégbíróság.",
+        "b": "A cég legfőbb szerve.",
+        "c": "A vezető tisztségviselő.",
+        "d": "A hitelező(k)."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "99",
+      "question": "Mikor van helye egyszerűsített cégbejegyzési eljárásnak?",
+      "options": {
+        "a": "Egyéni cég és Bt. alapításakor.",
+        "b": "Ha a cég alaptőkéje nem haladja meg a 100.000 Ft-ot.",
+        "c": "Ha a létesítő okirat szerződésminta alapján készült.",
+        "d": "Ha a tagok száma egy fő."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "100",
+      "question": "Mely cégeknek kell bankszámlával rendelkeznie?",
+      "options": {
+        "a": "Csak a Zrt.-nek és az Nyrt.-nek.",
+        "b": "A gazdasági társaságoknak.",
+        "c": "A Zrt.-nek, Nyrt.-nek és a Kft.-nek.",
+        "d": "Minden cégnek bankszámlával kell rendelkeznie."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "101",
+      "question": "Mennyi egy Zrt. egyszerűsített cégbejegyzési eljárásának illetéke?",
+      "options": {
+        "a": "10.000 Ft",
+        "b": "50.000 Ft",
+        "c": "100.000 Ft",
+        "d": "Az eljárás illetékmentes."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "102",
+      "question": "Mennyi egy Kft. rendes (nem egyszerűsített) cégbejegyzési eljárásának illetéke?",
+      "options": {
+        "a": "10.000 Ft",
+        "b": "50.000 Ft",
+        "c": "100.000 Ft",
+        "d": "Az eljárás illetékmentes."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "103",
+      "question": "Ki képviseli a céget a végelszámolás kezdő időpontja után?",
+      "options": {
+        "a": "A vezető tisztségviselő.",
+        "b": "A vagyonfelügyelő.",
+        "c": "A felügyelőbizottság elnöke.",
+        "d": "A végelszámoló."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "104",
+      "question": "Melyik eljárásnak nem célja a cég jogutód nélküli megszüntetése?",
+      "options": {
+        "a": "A felszámolási eljárásnak.",
+        "b": "A csődeljárásnak.",
+        "c": "A végelszámolásnak.",
+        "d": "Mindegyiknek az a célja."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "105",
+      "question": "Mi a csődeljárás célja?",
+      "options": {
+        "a": "A fizetésképtelen adós cég jogutód nélküli megszüntetése.",
+        "b": "A nem fizetésképtelen cég jogutód nélküli megszüntetése.",
+        "c": "Az adós cég fizetési haladékot kap a hitelezőkkel való megegyezés céljából.",
+        "d": "Az adós cég vagyonának hatósági árverésen való értékesítése."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "106",
+      "question": "Mi a végelszámolás célja?",
+      "options": {
+        "a": "A fizetésképtelen adós cég jogutód nélküli megszüntetése.",
+        "b": "A nem fizetésképtelen cég jogutód nélküli megszüntetése.",
+        "c": "Az adós cég fizetési haladékot kap a hitelezőkkel való megegyezés céljából.",
+        "d": "Az adós cég vagyonának hatósági árverésen való értékesítése."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "107",
+      "question": "Mi a felszámolási eljárás célja?",
+      "options": {
+        "a": "A fizetésképtelen adós cég jogutód nélküli megszüntetése.",
+        "b": "A nem fizetésképtelen cég jogutód nélküli megszüntetése.",
+        "c": "Az adós cég fizetési haladékot kap a hitelezőkkel való megegyezés céljából.",
+        "d": "Az adós cég vagyonának hatósági árverésen való értékesítése."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "108",
+      "question": "Melyik eljárás indul meg a cégbírósághoz benyújtott változásbejegyzési kérelemmel?",
+      "options": {
+        "a": "Csődeljárás.",
+        "b": "Végelszámolás.",
+        "c": "Felszámolási eljárás.",
+        "d": "A fentiek közül egyik sem."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "109",
+      "question": "Melyik eljárást indíthatja meg a hitelező az adós cég ellen?",
+      "options": {
+        "a": "A végelszámolást.",
+        "b": "A csődeljárást.",
+        "c": "A felszámolási eljárást.",
+        "d": "Kényszer-törlési eljárást."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "06_Cegeljaras",
+      "questionNumber": "110",
+      "question": "Melyik eljárást milyen fórumon kell megindítani? Válassza ki a helyeset.",
+      "options": {
+        "a": "Csődeljárást a cégbíróságon.",
+        "b": "Felszámolási eljárást a rendes bíróságon (törvényszéken).",
+        "c": "Végelszámolást a rendes bíróságon (törvényszéken).",
+        "d": "Cégbejegyzési eljárást a rendes bíróságon (törvényszéken)."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "111",
+      "question": "Kivel szemben nem illeti meg a birtokvédelem joga a birtokost?",
+      "options": {
+        "a": "A tulajdonossal szemben.",
+        "b": "A hitelezővel szemben.",
+        "c": "Azzal szemben, akitől a dolgot tilos önhatalommal szerezte meg.",
+        "d": "Kivétel nélkül mindenkivel szemben megilleti."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "112",
+      "question": "Melyek a birtokvédelem megengedett eszközei?",
+      "options": {
+        "a": "Minden esetben a bírósághoz kell fordulni.",
+        "b": "Minden esetben a jegyzőhöz kell fordulni.",
+        "c": "Minden esetben a rendőrséghez kell fordulni.",
+        "d": "Bírósághoz vagy jegyzőhöz fordulás, speciális esetben önhatalommal való fellépés."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "113",
+      "question": "Az alábbiak közül melyik nem tartozik a \"szükséges költségek\" körébe?",
+      "options": {
+        "a": "Az állagmegóvásra fordított költségek.",
+        "b": "A kártól való megóvásra fordított költségek.",
+        "c": "A dolog értékét növelő költségek.",
+        "d": "Mindhárom fenti a \"szükséges\" költségek körébe tartozik."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "114",
+      "question": "Milyen költségei megtérítését követelheti a rosszhiszemű jogalap nélküli birtokos?",
+      "options": {
+        "a": "A dologra fordított szükséges költségei megtérítését.",
+        "b": "A dologra fordított hasznos költségei megtérítését.",
+        "c": "A szükséges és hasznos költségei megtérítését is követelheti.",
+        "d": "Semmilyen költségei megtérítését nem követelheti."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "115",
+      "question": "Az alábbiak közül melyik nem lehet tulajdonjog tárgya?",
+      "options": {
+        "a": "Az elektromos energia (villamos áram).",
+        "b": "A szellemi alkotás.",
+        "c": "Az állatok.",
+        "d": "Az értékpapír."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "116",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "Az ingatlan tulajdonosa a használat jogát másnak átengedheti.",
+        "b": "Az ingatlan tulajdonosa a tulajdonjogát másra átruházhatja.",
+        "c": "Az ingatlan tulajdonosa a tulajdonjogával felhagyhat.",
+        "d": "Mindhárom előző állítás igaz."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "117",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Szükséghelyzetben okozott kár esetén a (károsult) tulajdonos kártérítést követelhet.",
+        "b": "Közérdekű használat esetén a tulajdonost kártérítés illeti meg.",
+        "c": "Kisajátítás esetén a tulajdonost kártérítés illeti meg.",
+        "d": "Mindhárom fenti esetben kártalanítás és nem kártérítés illeti meg a tulajdonost."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "118",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Jogellenes károkozás esetén a (károsult) tulajdonos kártérítést követelhet.",
+        "b": "Közérdekű használat esetén a tulajdonost kártérítés illeti meg.",
+        "c": "Kisajátítás esetén a tulajdonost kártérítés illeti meg.",
+        "d": "Mindhárom fenti esetben kártalanítás és nem kártérítés illeti meg a tulajdonost."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "119",
+      "question": "Az alábbiak közül melyik tulajdonszerzési mód származékos?",
+      "options": {
+        "a": "Tulajdon átruházás.",
+        "b": "Hatósági árverés útján való tulajdonszerzés.",
+        "c": "Elbirtoklás.",
+        "d": "Kisajátítás."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "120",
+      "question": "Mikor száll át az ingatlan tulajdonjoga átruházás esetén?",
+      "options": {
+        "a": "A szerződés megkötésekor.",
+        "b": "A felek által a szerződésben meghatározott időpontban.",
+        "c": "A birtokbaadáskor.",
+        "d": "Az új tulajdonosnak az ingatlan-nyilvántartásba való bejegyzésével."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "121",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "Kisajátítás csak közérdekű célra lehetséges.",
+        "b": "Kisajátítani csak ingatlant lehet.",
+        "c": "A kisajátítást csak az állam kérheti.",
+        "d": "A kisajátítási eljárás során a kisajátítási hatóság tárgyalást tart."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "122",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Az ingatlan elbirtoklási ideje 10 év.",
+        "b": "Bűncselekménnyel megszerzett dolgon nem következik be az elbirtoklás.",
+        "c": "Ingatlan elbirtoklásához a tulajdonjogot az ingatlan-nyilvántartásba be kell jegyezni.",
+        "d": "Elbirtoklással csak ingó dolog tulajdonjogát lehet megszerezni."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "123",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "Villamoson felejtett dolgon nem lehet találással tulajdont szerezni.",
+        "b": "Gazdátlan dolgon nem lehet találással tulajdont szerezni.",
+        "c": "A találó csak akkor válik tulajdonossá, ha a korábbi tulajdonos 1 éven belül nem jelentkezik.",
+        "d": "A találás származékos tulajdonszerzési mód."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "124",
+      "question": "Melyik állítás hamis a zálogjogviszony esetén?",
+      "options": {
+        "a": "A jogviszony alanya a személyes kötelezett és a zálogjogosult.",
+        "b": "A zálogtárgy tulajdonosa a zálogkötelezett.",
+        "c": "A zálogjogosult kielégítési joga akkor nyílik meg, ha a személyes kötelezett nem teljesít.",
+        "d": "A zálogkötelezett csak a zálogtárggyal felel a zálogjogosultnak."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "125",
+      "question": "Melyik állítás hamis a zálogjogviszony esetén?",
+      "options": {
+        "a": "A jogviszony alanya a zálogkötelezett és a zálogjogosult.",
+        "b": "A zálogtárgy tulajdonosa a zálogjogosult.",
+        "c": "A zálogjogosult kielégítési joga akkor nyílik meg, ha a személyes kötelezett nem teljesít.",
+        "d": "A zálogkötelezett csak a zálogtárggyal felel a zálogjogosultnak."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "126",
+      "question": "Melyik állítás hamis a zálogjogviszony esetén?",
+      "options": {
+        "a": "A jogviszony alanya a zálogkötelezett és a zálogjogosult.",
+        "b": "A zálogtárgy tulajdonosa a zálogkötelezett.",
+        "c": "A zálogjogosult kielégítési joga akkor nyílik meg, ha a személyes kötelezett nem teljesít.",
+        "d": "A zálogkötelezett teljes vagyonával felel a zálogjogosultnak."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "127",
+      "question": "Melyik állítás hamis a zálogjogviszony esetén?",
+      "options": {
+        "a": "Az óvadék is a zálog egy fajtája.",
+        "b": "Jelzálogjog csak ingatlanon alapítható.",
+        "c": "Kézizálogjog tárgya csak ingó dolog lehet.",
+        "d": "A személyes kötelezett és a zálogkötelezett lehet ugyanaz a személy."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "128",
+      "question": "Melyiket nem teheti meg a haszonélvezeti jog jogosultja?",
+      "options": {
+        "a": "A dolgot nem hasznosíthatja.",
+        "b": "A haszonélvezeti jogot nem ruházhatja át.",
+        "c": "A dolgot nem tarthatja a birtokában.",
+        "d": "A fenti 3 mindegyikét megteheti."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "07_Dologi_jog",
+      "questionNumber": "129",
+      "question": "Az alábbi esetek közül melyikben nem használhatja a birtokos a dolgot?",
+      "options": {
+        "a": "Haszonkölcsön esetén.",
+        "b": "Kézizálog esetén.",
+        "c": "Haszonélvezeti jog esetén.",
+        "d": "A fenti esetek mindegyikében használhatja."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "130",
+      "question": "Az alábbiak közül melyik magatartásra nem irányulhat a kötelem?",
+      "options": {
+        "a": "Valaminek az adására.",
+        "b": "Valamilyen tevékenység elvégzésére.",
+        "c": "Valamitől való tartózkodásra.",
+        "d": "Mindegyik fenti magatartásra irányulhat."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "131",
+      "question": "Az alábbiak közül melyikből nem keletkezhet kötelem?",
+      "options": {
+        "a": "Jogalap nélküli gazdagodásból.",
+        "b": "Személyiségi jog megsértéséből.",
+        "c": "Utaló magatartásból.",
+        "d": "A fentiek mindegyikéből keletkezhet."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "132",
+      "question": "Az alábbiak közül melyik károkozás jogellenes?",
+      "options": {
+        "a": "A károsult beleegyezésével okozott kár.",
+        "b": "Jogtalan támadás elhárítása során a támadónak okozott kár.",
+        "c": "Szükséghelyzetben okozott kár.",
+        "d": "A fentiek egyike sem jogellenes."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "133",
+      "question": "Az alábbiak közül melyik esetben keletkezik kötelem (kötelezettség)?",
+      "options": {
+        "a": "Jogtalan támadás elhárítása során a támadónak okozott kár esetén.",
+        "b": "A károsult beleegyezésével okozott kár esetén.",
+        "c": "Szükséghelyzetben okozott kár esetén.",
+        "d": "Egyik esetben sem keletkezik."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "134",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Kártérítési kötelezettséghez nem szükséges a kár bekövetkezése.",
+        "b": "A kár bekövetkezését a károsultnak kell bizonyítania.",
+        "c": "Akit személyiségi jogában megsértenek, kártérítést követelhet.",
+        "d": "Akit személyiségi jogában megsértenek, kártalanítást követelhet."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "135",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A sérelemdíj megállapításához nem szükséges kár bekövetkezése.",
+        "b": "A becsületsértésért büntetőeljárásban kérhető sérelemdíj.",
+        "c": "A becsületsértésért megítélt pénzbüntetés a sértettet illeti.",
+        "d": "A személyiségi jog megsértése bűncselekmény."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "136",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Az ajándékozás egyoldalú nyilatkozat.",
+        "b": "Ha valaki nyilvánosan díjat ígér egy teljesítményért, nem köteles azt teljesíteni.",
+        "c": "Ha valaki közérdekű célra vállal kötelezettséget, az egy szerződés az állammal.",
+        "d": "A szerződés soha nem lehet egyoldalú nyilatkozat."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "137",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Ha valaki tévedésből többet utal át a vételárnál, nem követelheti azt vissza.",
+        "b": "Ha valaki tévedésből többet utal át a vételárnál, az ajándékozásnak minősül.",
+        "c": "Ha valaki tévedésből többet utal át, a többletet a másik köteles visszatéríteni.",
+        "d": "Ha valaki tévedésből többet utal át, a többlet felét visszakövetelheti."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "138",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Értékpapírt csak írásban, okirati formában lehet kibocsátani.",
+        "b": "Az értékpapír egy szerződés a kibocsátó és a jogosult között.",
+        "c": "Az értékpapírban foglalt követelés nem átruházható.",
+        "d": "A befektetési jegy az értékpapír egyik fajtája."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "139",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A váltó hitelviszonyt megtestesítő értékpapír.",
+        "b": "A kötvény tagsági jogokat megtestesítő értékpapír.",
+        "c": "A részvény tagsági jogokat megtestesítő értékpapír.",
+        "d": "A közraktári jegy dologi jogot megtestesítő értékpapír."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "140",
+      "question": "Az alábbi esetek közül melyikben nem szűnik meg a kötelem (fő szabály szerint)?",
+      "options": {
+        "a": "A szolgáltatás teljesítésével.",
+        "b": "A kötelezett halálával.",
+        "c": "Tartozásátvállalás esetén.",
+        "d": "A jogosult jogutód nélküli megszűnése esetén."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "141",
+      "question": "Hányféle formában lehet jognyilatkozatot tenni? Sorolja is fel őket.",
+      "options": {
+        "a": "2, amelyek a következők:",
+        "b": "3, amelyek a következők: szóban, írásban, ráutaló magatartással",
+        "c": "4, amelyek a következők:",
+        "d": "5, amelyek a következők:"
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "142",
+      "question": "Mikor minősül a jognyilatkozat írásba foglaltnak?",
+      "options": {
+        "a": "Ha a nyilatkozó saját kezűleg írta.",
+        "b": "Ha két tanú aláírta.",
+        "c": "Ha a nyilatkozó aláírta.",
+        "d": "Ha ügyvéd aláírta."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "143",
+      "question": "Az alábbiak közül ki nem készíthet közokiratot?",
+      "options": {
+        "a": "Ügyvéd.",
+        "b": "Bíróság.",
+        "c": "Közjegyző.",
+        "d": "Közigazgatási szerv."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "144",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A képviseleti jog alapulhat vállalkozási szerződésen.",
+        "b": "A képviseleti jog alapulhat létesítő okiraton.",
+        "c": "A képviseleti jog alapulhat meghatalmazáson.",
+        "d": "A képviseleti jog alapulhat jogszabályon."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "145",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Jognyilatkozatot csak személyesen lehet tenni.",
+        "b": "A képviselő jognyilatkozata a képviselőt jogosítja és kötelezi.",
+        "c": "A meghatalmazás egyoldalú jognyilatkozat.",
+        "d": "A meghatalmazás szóban nem érvényes."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "146",
+      "question": "Hány év alatt évülnek el a követelések (fő szabály szerint)?",
+      "options": {
+        "a": "3 év alatt.",
+        "b": "5 év alatt.",
+        "c": "1 év alatt.",
+        "d": "A követelések nem évülnek el."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "08_Kotelmi_jog",
+      "questionNumber": "147",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Elévült követelés bírósági eljárásban csak jogi képviselettel érvényesíthető.",
+        "b": "Ha valaki elévült követelést teljesít, utóbb visszakövetelheti azt.",
+        "c": "A fogadásból eredő követelés bíróság előtt 1 évig érvényesíthető.",
+        "d": "Mindhárom fenti állítás hamis."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "148",
+      "question": "Melyik állítás a legpontosabb a szerződésre vonatkozóan?",
+      "options": {
+        "a": "A szerződés a felek egyidejű és egybehangzó jognyilatkozata.",
+        "b": "A szerződés a felek kölcsönös és egyidejű jognyilatkozata.",
+        "c": "A szerződés a felek kölcsönös és egybehangzó jognyilatkozata.",
+        "d": "A szerződés a felek kölcsönös, egybehangzó és egyidejű jognyilatkozata."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "149",
+      "question": "Az alábbiak közül melyik nem tartozik a szerződési jog legfontosabb alapelvei közé?",
+      "options": {
+        "a": "A szerződési szabadság elve.",
+        "b": "A visszterhesség vélelme.",
+        "c": "Az együttműködési és tájékoztatási kötelezettség.",
+        "d": "A gyengébb fél érdekei védelmének az elve."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "150",
+      "question": "Mi történik ha a felek szerződési nyilatkozatai lényeges kérdésben eltérnek?",
+      "options": {
+        "a": "A szerződés megtámadható lesz.",
+        "b": "A szerződés érvénytelen lesz.",
+        "c": "A szerződés nem jön létre.",
+        "d": "A bíróság ítéletével kiküszöböli az eltérést."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "151",
+      "question": "Melyik állítás hamis az ajánlatra vonatkozóan?",
+      "options": {
+        "a": "Aki ajánlatot tesz, meghatározott ideig kötve van az ajánlathoz.",
+        "b": "Az ajánlati kötöttség idejét a felek közösen határozzák meg.",
+        "c": "Ha a másik fél határidőben elfogadja az ajánlatot, a szerződés létrejön.",
+        "d": "Ha a másik fél eltérő tartalommal fogadja el, az új ajánlatnak minősül."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "152",
+      "question": "Az alábbiak közül melyikből nem származhat szerződéskötési kötelezettség?",
+      "options": {
+        "a": "Jogszabályból.",
+        "b": "Versenyeztetési eljárásból.",
+        "c": "Előszerződésből.",
+        "d": "Mindháromból fentiből származhat."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "153",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Az Általános Szerződési Feltételeket a felek előre, közösen határozzák meg.",
+        "b": "A fogyasztó csak természetes személy lehet.",
+        "c": "Távollévők között kötött szerződés létrejöhet két vállalkozás között is.",
+        "d": "Fogyasztói szerződés esetén a fogyasztót 14 napon belül elállási jog illeti meg."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "154",
+      "question": "Az érvénytelenségnek hányféle formája van a polgári jogban, és melyek ezek?",
+      "options": {
+        "a": "3, éspedig a következők:"
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "155",
+      "question": "Az alábbiak közül melyik a célzott joghatás hibája?",
+      "options": {
+        "a": "A tévedés.",
+        "b": "A megtévesztés.",
+        "c": "A jó erkölcsbe ütközés.",
+        "d": "A jogellenes fenyegetés."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "156",
+      "question": "Az alábbi esetek közül melyikben merül fel a szerződési akarat hibája?",
+      "options": {
+        "a": "A megtévesztéssel kötött szerződés.",
+        "b": "Az uzsorás szerződés.",
+        "c": "A jogszabályba ütköző szerződés.",
+        "d": "A nem megfelelő formában megkötött szerződés."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "157",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "A jogszabályba ütköző szerződés megtámadható.",
+        "b": "A jogellenes fenyegetéssel kötött szerződés semmis.",
+        "c": "Az uzsorás szerződés semmis.",
+        "d": "Mindhárom fenti állítás hamis."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "158",
+      "question": "Az alábbiak közül melyiknek a jogkövetkezménye a szerződés semmissége?",
+      "options": {
+        "a": "A feltűnő értékaránytalansággal kötött szerződés.",
+        "b": "A megtévesztéssel kötött szerződés.",
+        "c": "A jó erkölcsbe ütköző szerződés.",
+        "d": "A jogellenes fenyegetéssel kötött szerződés."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "159",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "Érvénytelen szerződés alapján a teljesítés nem követelhető.",
+        "b": "Hatálytalan szerződés alapján a teljesítés nem követelhető.",
+        "c": "Érvénytelen szerződés alapján teljesített szolgáltatást nem lehet visszakövetelni.",
+        "d": "Érvénytelen szerződés utóbb érvényessé válhat a felek akaratából."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "160",
+      "question": "Szerződésszegés esetén melyiket nem teheti meg a sérelmet szenvedett fél?",
+      "options": {
+        "a": "Továbbra is követelheti a teljesítést.",
+        "b": "Fedezeti szerződést köthet és követelheti annak költségeit.",
+        "c": "A nála levő, a másik fél tulajdonát képező dologból kielégítést kereshet.",
+        "d": "A saját szolgáltatását visszatarthatja."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "161",
+      "question": "Az alábbiak közül melyik nem tartozik a szerződésszegés nevesített esetei közé?",
+      "options": {
+        "a": "A késedelem.",
+        "b": "Az elállás.",
+        "c": "A lehetetlenülés.",
+        "d": "A teljesítés megtagadása."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "162",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "Ha jogosult késedelembe esik a kárveszély átszáll rá.",
+        "b": "Ha a hiba a teljesítés után keletkezett, szavatossági igény nem érvényesíthető.",
+        "c": "Ha a teljesítés lehetetlenné válik, a szerződés megtámadható.",
+        "d": "A kellékszavatossági igények 1 év alatt elévülnek."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "163",
+      "question": "Mennyi a kellékszavatossági igények elévülési ideje fogyasztói szerződés esetén?",
+      "options": {
+        "a": "1 év",
+        "b": "2 év",
+        "c": "5 év",
+        "d": "Fogyasztói szerződés esetén ezen igények nem évülnek el."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "164",
+      "question": "Az alábbiak közül melyiket nem választhatja a fogyasztó termékszavatossági igényként?",
+      "options": {
+        "a": "A kijavítást.",
+        "b": "A kicserélést.",
+        "c": "Az elállást.",
+        "d": "Mindhármat választhatja."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "165",
+      "question": "Melyik állítás igaz a jótállásra vonatkozóan?",
+      "options": {
+        "a": "A jótállás minden szerződés esetén megilleti a szolgáltatás jogosultját.",
+        "b": "A szavatosság és a jótállás ugyanazt jelenti.",
+        "c": "A jótállási idő nem lehet hosszabb 5 évnél.",
+        "d": "A jótállás lehet önkéntes vagy kötelező."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "166",
+      "question": "Az alábbi alanyváltozások közül melyik háromoldalú megállapodás?",
+      "options": {
+        "a": "A jogátruházás.",
+        "b": "Az engedményezés.",
+        "c": "A tartozásátvállalás.",
+        "d": "Egyik sem."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "09_Szerzodesek",
+      "questionNumber": "167",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A szerződés felmondása egyoldalú jognyilatkozat.",
+        "b": "Az elállás a jövőre nézve szünteti meg a szerződést.",
+        "c": "A szerződés felbontása a felek közös nyilatkozata.",
+        "d": "A felek a szerződést bármikor megszüntethetik."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "168",
+      "question": "Az alábbiak közül melyik jog nem alapítható (szerezhető meg) bármikor?",
+      "options": {
+        "a": "Az eladási jog.",
+        "b": "A vételi jog.",
+        "c": "A visszavásárlási jog.",
+        "d": "Az elővásárlási jog."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "169",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "Az eladási jog jogosultja egyoldalú nyilatkozattal eladhatja a dolgot.",
+        "b": "Az elővásárlási jog jogosultja egyoldalú nyilatkozattal megveheti a dolgot.",
+        "c": "A vételi jog jogosultja egyoldalú nyilatkozattal megveheti a dolgot.",
+        "d": "A visszavásárlási jog jogosultja egyoldalú nyilatkozattal megveheti a dolgot."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "170",
+      "question": "Az alábbiak közül melyiket nem kell az ingatlan-nyilvántartásba bejegyeztetni?",
+      "options": {
+        "a": "A tulajdonjog fenntartást.",
+        "b": "A vételi jogot.",
+        "c": "Az eladási jogot.",
+        "d": "Mindhárom fentit be kell jegyeztetni."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "171",
+      "question": "Az alábbiak közül melyiket nem kell az ingatlan-nyilvántartásba bejegyeztetni?",
+      "options": {
+        "a": "A tulajdonjog fenntartást.",
+        "b": "A vételi jogot.",
+        "c": "Az elbirtoklás megkezdődését.",
+        "d": "Mindhárom fentit be kell jegyeztetni."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "172",
+      "question": "Melyik állítás igaz?",
+      "options": {
+        "a": "Az ajándékozás egyoldalú jognyilatkozat.",
+        "b": "Ajándékozás történhet ellenérték fejében is.",
+        "c": "Az ajándék egyes esetekben visszakövetelhető.",
+        "d": "Az ajándékozásra a jogalap nélküli gazdagodás szabályait kell alkalmazni."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "173",
+      "question": "Melyik állítás hamis a vállalkozási szerződésre vonatkozóan?",
+      "options": {
+        "a": "A vállalkozási szerződés eredménykötelem.",
+        "b": "A megrendelő a teljesítés előtt bármikor elállhat.",
+        "c": "A vállalkozó a teljesítés előtt bármikor elállhat.",
+        "d": "A vállalkozót törvényes zálogjog illeti meg."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "174",
+      "question": "Az alábbiak közül melyik nem a vállalkozási szerződés altípusa?",
+      "options": {
+        "a": "A tervezési szerződés.",
+        "b": "A fuvarozási szerződés.",
+        "c": "A szállítmányozási szerződés.",
+        "d": "A kivitelezési szerződés."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "175",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A megbízási szerződés eredménykötelem.",
+        "b": "A megbízó a szerződést felmondhatja.",
+        "c": "A megbízott a szerződést felmondhatja.",
+        "d": "A megbízottat törvényes zálogjog illeti meg."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "10_egyes_szerzodesek",
+      "questionNumber": "176",
+      "question": "Az alábbiak közül melyik nem a megbízási szerződés altípusa?",
+      "options": {
+        "a": "A bizományi szerződés.",
+        "b": "A szállítmányozási szerződés.",
+        "c": "A közvetítői szerződés.",
+        "d": "A fuvarozási szerződés."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "11_Adatvédelem",
+      "questionNumber": "177",
+      "question": "Az alábbiak közül melyik nem minősül különleges adatnak?",
+      "options": {
+        "a": "Az érintett egészségi állapota.",
+        "b": "Az érintett vagyoni helyzete.",
+        "c": "Az érintett vallási meggyőződése.",
+        "d": "Az érintett politikai véleménye."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "11_Adatvédelem",
+      "questionNumber": "178",
+      "question": "Az alábbi műveletek közül melyik nem minősül adatkezelésnek?",
+      "options": {
+        "a": "Az adatok gyűjtése.",
+        "b": "Az adatok tárolása.",
+        "c": "Az adatok lekérdezése.",
+        "d": "Mind a három fenti művelet adatkezelésnek minősül."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "11_Adatvédelem",
+      "questionNumber": "179",
+      "question": "Az alábbi műveletek közül melyik minősül adatfeldolgozásnak?",
+      "options": {
+        "a": "Az adatok gyűjtése.",
+        "b": "Az adatkezelő megbízásából végzett adatkezelési műveletek elvégzése.",
+        "c": "Az adatok lekérdezése.",
+        "d": "Mind a három fenti művelet adatfeldolgozásnak minősül."
+      },
+      "correctAnswer": "b"
+    },
+    {
+      "section": "11_Adatvédelem",
+      "questionNumber": "180",
+      "question": "Az alábbi 3 állítás (a,b,c) közül melyik hamis?",
+      "options": {
+        "a": "Személyes adatok kezeléséhez elég ha az érintett szóban hozzájárult.",
+        "b": "Különleges adat csak törvényi előírás alapján kezelhető.",
+        "c": "Bűnügyi személyes adatot csak állami vagy önkormányzati szerv kezelhet.",
+        "d": "Mind a három fenti állítás igaz."
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "11_Adatvédelem",
+      "questionNumber": "181",
+      "question": "Az alábbi adatkezelők közül melyiknél nem kötelező adatvédelmi tisztviselő alkalmazása?",
+      "options": {
+        "a": "Állami feladatot ellátó adatkezelő szervezetnél.",
+        "b": "Bíróságoknál.",
+        "c": "Közfeladatot ellátó adatkezelő szervezetnél.",
+        "d": "Mindhárom fenti esetben kötelező."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "11_Adatvédelem",
+      "questionNumber": "182",
+      "question": "Az alábbiak jogok közül melyikkel nem rendelkezik a személyes adatok érintettje?",
+      "options": {
+        "a": "A törléshez való joggal.",
+        "b": "A helyesbítéshez való joggal.",
+        "c": "Az előzetes tájékozódáshoz való joggal.",
+        "d": "Mindhárom fenti joggal rendelkezik."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "11_Adatvédelem",
+      "questionNumber": "182/A",
+      "question": "Az alábbi állítások közül melyik hamis?",
+      "options": {
+        "a": "A NAIH elnökét a köztársasági elnök nevezi ki 9 évre.",
+        "b": "Az adatigénylésnek a közfeladatot ellátó szerv 15 napon belül köteles eleget tenni.",
+        "c": "Az adatigénylés költségtérítése a kézbesítés költségét nem tartalmazhatja.",
+        "d": "Adatigénylés benyújtása esetén a jogi képviselet nem kötelező."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "12_Szellemi_alkotas",
+      "questionNumber": "183",
+      "question": "Az alábbiak közül melyik alkotás nem áll a szerzői jog védelme alatt?",
+      "options": {
+        "a": "Ötlet, eljárás.",
+        "b": "Szoftver",
+        "c": "Adatbázis",
+        "d": "Térkép"
+      },
+      "correctAnswer": "a"
+    },
+    {
+      "section": "12_Szellemi_alkotas",
+      "questionNumber": "184",
+      "question": "Mennyi ideig védi a szerzői jog a művet?",
+      "options": {
+        "a": "50 évig.",
+        "b": "A szerző élete végéig.",
+        "c": "A szerző életében és halála után 70 évig.",
+        "d": "20 évig."
+      },
+      "correctAnswer": "c"
+    },
+    {
+      "section": "12_Szellemi_alkotas",
+      "questionNumber": "185",
+      "question": "Melyik állítás hamis?",
+      "options": {
+        "a": "A felhasználási engedély korlátozható valamely területre.",
+        "b": "A felhasználási engedély korlátozható megadott időtartamra.",
+        "c": "A felhasználási engedély korlátozható valamely felhasználási módra.",
+        "d": "A felhasználási engedély szóban is érvényes."
+      },
+      "correctAnswer": "d"
+    },
+    {
+      "section": "12_Szellemi_alkotas",
+      "questionNumber": "186",
+      "question": "Mennyi ideig védi a szabadalmi oltalom a találmányt?",
+      "options": {
+        "a": "10 évig.",
+        "b": "20 évig.",
+        "c": "A szabadalmas élete végéig.",
+        "d": "A szabadalmas életében és halála után 20 évig."
+      },
+      "correctAnswer": "b"
+    }
+  ]
+}
